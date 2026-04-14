@@ -4,6 +4,7 @@
 
 [English version](README.en.md)
 
+👉 [**Подписываейтесь на наш канал**](https://t.me/neiro_company)
 ---
 
 ## Требования
